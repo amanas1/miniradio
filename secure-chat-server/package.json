@@ -1,0 +1,16 @@
+{
+  "name": "streamflow-e2ee-server",
+  "version": "1.0.0",
+  "description": "E2EE Relay Server for StreamFlow Chat",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
